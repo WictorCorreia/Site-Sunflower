@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt=br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Sunflower </title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel="stylesheet">
+    <link rel="shortcut icon" href="./girassol.png" type="image/x-icon">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <img id="sunF" src="./girassol.png" alt="">
+    <div class="container">
+        <div class="circle1"></div>
+        <div class="circle2"></div>
+        <div class="user">
+            <h1 id="title"> LOGIN  </h1>
+            <input type="text" id="email" placeholder=" Email"> 
+            <i class="bx bxs-user"></i>
+        </div>
+        <div class="passw">
+            <input type="password" id="password" placeholder=" Senha"> 
+            <i class="bx bxs-lock-alt"></i>
+        </div>
+        <div class="Remember">
+            <label id="saveL">
+            <input type="checkbox"id="saveP">
+            Lembrar senha 
+            </label> 
+            <a id="linkR" href="..."> Esqueci a senha </a>
+        </div>
+        <button id="btnL" onclick="verify()"> Logar </button>
+    </div>
+<script src="login.js">
+</script>
+</body>
+</html>
