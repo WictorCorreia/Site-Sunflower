@@ -20,14 +20,16 @@ function verify(){
 
         if(passw){
             console.log(passw.value + ' Senha válida!');
+            
+            if(email && passw ){
+            console.log('Tá mec mn, loga aí')
+            alert('Tá mec mn, loga aí')
+
+            window.location.href = "../SitePage/site.html";
+        }
         } else {
             console.log(' Senha fraca! ');
             alert('Senha fraca! Fortifique-a e tente novamente!')
-        }
-
-        if(email == true & passw == true){
-            console.log('Tá mec mn, loga aí')
-            alert('Tá mec mn, loga aí')
         }
     }
 }
